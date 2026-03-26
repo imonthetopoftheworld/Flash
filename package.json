@@ -1,0 +1,11 @@
+{
+  "name": "flash-bot",
+  "version": "1.0.0",
+  "main": "m.js",
+  "scripts": {
+    "start": "node m.js"
+  },
+  "dependencies": {
+    "node-telegram-bot-api": "^0.61.0"
+  }
+}
